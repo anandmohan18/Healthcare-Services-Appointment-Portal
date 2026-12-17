@@ -1,0 +1,169 @@
+#portal[hidden] {
+    display:none;
+}
+.button-outline {
+    background:transparent;
+    color:var(--deep);
+    border:1px solid #b9cbbd;
+}
+.dashboard-heading {
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    margin-bottom:28px;
+}
+.dashboard-heading h2 {
+    font:500 37px Manrope;
+    letter-spacing:-1.5px;
+    margin:10px 0 0;
+}
+.dashboard-grid {
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:16px;
+}
+.dashboard-panel {
+    background:white;
+    border:1px solid var(--line);
+    border-radius:9px;
+    padding:20px;
+    min-width:0;
+}
+.panel-heading {
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:8px;
+    border-bottom:1px solid #edf0ec;
+    padding-bottom:14px;
+    margin-bottom:10px;
+}
+.panel-heading>div {
+    display:flex;
+    align-items:center;
+    gap:9px;
+}
+.panel-heading h3 {
+    font:700 14px Manrope;
+    margin:0;
+}
+.panel-heading>a {
+    font-size:10px;
+    color:#47725b;
+    font-weight:700;
+}
+.panel-icon {
+    width:30px;
+    height:30px;
+    border-radius:9px;
+    display:grid;
+    place-items:center;
+    background:#edf3ec;
+    color:#47725b;
+}
+.record-list {
+    display:grid;
+    gap:9px;
+}
+.record-item {
+    padding:12px 2px;
+    border-bottom:1px solid #edf0ec;
+}
+.record-item:last-child {
+    border-bottom:0;
+}
+.record-type {
+    font-size:8px;
+    text-transform:uppercase;
+    letter-spacing:1px;
+    font-weight:700;
+    color:#9a7055;
+}
+.record-item h4 {
+    font:700 12px Manrope;
+    margin:5px 0;
+}
+.record-item h4 small {
+    font:500 10px 'DM Sans';
+    color:#809087;
+}
+.record-item p {
+    font-size:10px;
+    color:#75827c;
+    line-height:1.55;
+    margin:4px 0;
+}
+.record-item>small {
+    font-size:9px;
+    color:#99a39d;
+}
+.record-privacy {
+    font-size:9px;
+    color:#929c95;
+    margin:10px 0 0;
+}
+.empty-state {
+    padding:12px 3px;
+    font-size:11px;
+    line-height:1.7;
+    color:#819087;
+}
+.cancel-appointment {
+    border:0;
+    background:none;
+    padding:5px 0;
+    color:#a45c4b;
+    font-size:10px;
+    font-weight:700;
+    cursor:pointer;
+}
+.auth-cards {
+    display:grid;
+    gap:12px;
+}
+.auth-cards .register-card {
+    padding:22px;
+}
+.register-details {
+    background:#fff;
+    border:1px solid #e5ebe3;
+    border-radius:9px;
+    box-shadow:0 14px 34px #294a3410;
+}
+.register-details summary {
+    cursor:pointer;
+    padding:15px 20px;
+    color:#315e50;
+    font-size:11px;
+    font-weight:700;
+}
+.register-details[open] summary {
+    border-bottom:1px solid #edf0ec;
+}
+.register-details .register-card {
+    box-shadow:none;
+    border:0;
+}
+.condition-guidance {
+    border-top:1px solid #edf0ec;
+    padding-top:7px;
+    margin-top:8px!important;
+    color:#587463!important;
+}
+@media(max-width:640px) {
+    .dashboard-grid {
+        grid-template-columns:1fr;
+    }
+    .dashboard-heading h2 {
+        font-size:29px;
+    }
+    .dashboard-panel {
+        padding:15px;
+    }
+    .patient-dashboard {
+        padding-top:50px;
+    }
+    .auth-cards .register-card {
+        padding:18px;
+    }
+}
